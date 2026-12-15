@@ -126,7 +126,7 @@ const NAV = { brand: "Ankur & Sunaina", number: "/ 27.01.27", place: "Amritsar, 
 const MAP_URL =
   "https://www.google.com/maps/search/?api=1&query=HK+Clarks+Inn+District+Shopping+Complex+SU-14+B-Block+Ranjit+Avenue+Amritsar+Punjab+143001";
 const ADDRESS = "District Shopping Complex, SU-14, B-Block, Ranjit Avenue, Amritsar, Punjab 143001";
-const PHONE = "70091117966";
+const PHONE = "7009117966";
 
 const STATEMENT = ["Two families,", "one evening,", "and you."];
 
